@@ -1,16 +1,28 @@
-# React + Vite
+# takeUforward SWE Summer Intern Submission
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project implements a React component `WallCalendar`, styled with Tailwind. It is a calendar component to which displays month-wise dates. It also contains a notes panel showing the notes attached to a particular date or a range of dates.
 
-Currently, two official plugins are available:
+To select a date (to view/modify it's notes), simply click/tap on it. To select a range of dates, click/tap on the starting date and drag to the end date. This will show the notes for all the dates contained in the range.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Clicking/tapping the month or year indicator will show up a drop-down selector to select month or year (currently limited to this year +- 10).
 
-## React Compiler
+Live link: [https://tuf-task-eight.vercel.app/](https://tuf-task-eight.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[![takeUforward Task Submission](https://img.youtube.com/vi/lJz7TsGlOIw/0.jpg)](https://www.youtube.com/watch?v=lJz7TsGlOIw)
 
-## Expanding the ESLint configuration
+## Choices
+1. The project uses React instead of Next.js as there was no need to advance features like Routing or SSR.
+2. For styling Tailwind is the most optimal choice because of its flexibility: it allows direct mapping of almost all CSS attributes without manually writing CSS, but rather specifying classes.
+3. No local storage or backend is used as the assignment was meant to be "strictly frontend."
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Running
+1. Clone the repository
+
+2. Navigate into the folder and run the following command
+```sh-session
+npm install
+
+npm run dev
+```
+
+3. Navigate to: [http://localhost:5173/](http://localhost:5173/)
